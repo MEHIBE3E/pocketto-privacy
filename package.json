@@ -1,0 +1,15 @@
+{
+  "name": "pocketto-privacy",
+  "version": "1.3.0",
+  "private": true,
+  "description": "Public privacy policy site for the Pocketto app",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/verify.mjs",
+    "preview": "node scripts/preview.mjs"
+  }
+}
