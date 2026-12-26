@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Privacy policy for the Pocketto app (app.pocketto)." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Pocketto Privacy</title>
+    <style>
+      :root { color-scheme: dark; }
+      body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: #0e0f11; color: #f2f3f5; line-height: 1.55; }
+      main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+      h1 { font-size: 1.85rem; margin-bottom: 0.35rem; }
+      h2 { font-size: 1.15rem; margin-top: 1.85rem; }
+      p, li { color: #c5c9d0; }
+      a { color: #f2f3f5; }
+      .meta { color: #9aa1ab; font-size: 0.95rem; }
+      code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Pocketto privacy</h1>
+      <p class="meta">Last updated: December 25, 2026 · App version 1.3.0 · Package <code>app.pocketto</code></p>
+      <p>Pocketto 1.3.0 is a private local app. Reminders, notes, calendar events, chats, bots, mini-app data, shortcuts, and attachments stay on this device unless you export a backup yourself. Pocketto has no account system and no servers of its own. There is no tracking SDK and no advertising identifier.</p>
+
+      <h2>Optional model keys</h2>
+      <p>If you paste an API key for xAI, OpenAI, Gemini, Anthropic, or a custom endpoint in Settings, it is stored only on this device and sent directly to that provider when you chat. Pocketto does not upload keys or pocket data to our servers. Pocket content is sent to a model only after you explicitly start a chat that uses that key. Offline commands still work without a key.</p>
+      <p>Gemini Free tier may use prompts to improve Google products, and some Gemini models can be limited or unavailable in the EU/EEA. A paid Gemini API key follows paid-tier data terms.</p>
+
+      <h2>Permissions</h2>
+      <p>The Android app uses Internet for optional model replies. Camera and microphone are optional for photos and voice. Gallery photos are chosen with the system Photo Picker, without a media-library permission. Notifications are optional and used for timed reminders. Exact reminder timing uses <code>SCHEDULE_EXACT_ALARM</code> when you allow Alarms &amp; reminders; if that access is denied, Pocketto falls back to an inexact alarm. The app does not request <code>USE_EXACT_ALARM</code>. After reboot, an app update, or a clock change, saved reminders are restored from on-device storage. Android cloud backup is disabled (<code>allowBackup="false"</code>).</p>
+
+      <h2>What we don't do</h2>
+      <ul>
+        <li>No advertising and no advertising identifier</li>
+        <li>No analytics or tracking SDKs</li>
+        <li>No selling or sharing of personal data</li>
+        <li>No Pocketto account and no Pocketto backend</li>
+      </ul>
+
+      <h2>Deleting your data</h2>
+      <p>You can delete all data in Settings → Clear data, or by uninstalling the app.</p>
+
+      <h2>Children</h2>
+      <p>Pocketto is not directed at children under 13.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about this policy: <a href="mailto:pengryn.nazar@gmail.com">pengryn.nazar@gmail.com</a></p>
+
+      <h2 lang="cs">Zásady ochrany soukromí</h2>
+      <p lang="cs">Pocketto 1.3.0 je soukromá lokální aplikace. Data kapsy zůstávají na zařízení. Aplikace nemá účty ani vlastní servery. Volitelné API klíče se ukládají jen lokálně a posílají se přímo poskytovateli, až když sám spustíš chat. Obsah kapsy se do AI neposílá bez tohoto výslovného kroku. Fotky z galerie se vybírají systémovým Photo Pickerem, bez oprávnění k celé knihovně médií. Připomínky používají oznámení a na Androidu systémové budíky; přesné budíky jdou přes <code>SCHEDULE_EXACT_ALARM</code>, při zamítnutí se použije nepřesný fallback. Aplikace nežádá <code>USE_EXACT_ALARM</code>. Záloha Androidu do cloudu je vypnutá. Data smažeš v Nastavení nebo odinstalováním. Kontakt: <a href="mailto:pengryn.nazar@gmail.com">pengryn.nazar@gmail.com</a>.</p>
+    </main>
+  </body>
+</html>
